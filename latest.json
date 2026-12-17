@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-16T22:22:28.915307",
+    "last_updated": "2026-12-17T02:37:50.525396",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.104"
@@ -142,7 +142,7 @@
   "history": {
     "available": true,
     "last_generated": "2026-11-16",
-    "age_days": 30,
+    "age_days": 31,
     "total_months": 9,
     "history_confidence": "medium"
   },
@@ -333,12 +333,12 @@
       "power_curve_delta": {
         "window_days": 28,
         "current_window": {
-          "start": "2026-11-19",
-          "end": "2026-12-16"
+          "start": "2026-11-20",
+          "end": "2026-12-17"
         },
         "previous_window": {
-          "start": "2026-10-22",
-          "end": "2026-11-18"
+          "start": "2026-10-23",
+          "end": "2026-11-19"
         },
         "anchors": null,
         "rotation_index": null,
@@ -347,12 +347,12 @@
       "hr_curve_delta": {
         "window_days": 28,
         "current_window": {
-          "start": "2026-11-19",
-          "end": "2026-12-16"
+          "start": "2026-11-20",
+          "end": "2026-12-17"
         },
         "previous_window": {
-          "start": "2026-10-22",
-          "end": "2026-11-18"
+          "start": "2026-10-23",
+          "end": "2026-11-19"
         },
         "anchors": null,
         "rotation_index": null,
@@ -362,8 +362,8 @@
         "note": "No sustainability data available.",
         "window": {
           "days": 42,
-          "start": "2026-11-05",
-          "end": "2026-12-16"
+          "start": "2026-11-06",
+          "end": "2026-12-17"
         }
       },
       "dfa_a1_profile": null
@@ -431,7 +431,7 @@
     "p_max": null,
     "power_model_source": "unavailable",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-16T22:22:28.914609",
+    "calculation_timestamp": "2026-12-17T02:37:50.524548",
     "data_quality": {
       "hrv_data_points": 0,
       "rhr_data_points": 0,
