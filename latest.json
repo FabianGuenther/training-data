@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-20T22:58:40.791738",
+    "last_updated": "2026-12-21T01:52:29.474995",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.104"
@@ -130,7 +130,7 @@
     },
     "phase_context": {
       "phase": "Base",
-      "phase_week": 4,
+      "phase_week": 1,
       "amber_threshold": 2,
       "modifier_applied": "default"
     },
@@ -142,7 +142,7 @@
   "history": {
     "available": true,
     "last_generated": "2026-12-20",
-    "age_days": 0,
+    "age_days": 1,
     "total_months": 10,
     "history_confidence": "medium"
   },
@@ -333,12 +333,12 @@
       "power_curve_delta": {
         "window_days": 28,
         "current_window": {
-          "start": "2026-11-23",
-          "end": "2026-12-20"
+          "start": "2026-11-24",
+          "end": "2026-12-21"
         },
         "previous_window": {
-          "start": "2026-10-26",
-          "end": "2026-11-22"
+          "start": "2026-10-27",
+          "end": "2026-11-23"
         },
         "anchors": null,
         "rotation_index": null,
@@ -347,12 +347,12 @@
       "hr_curve_delta": {
         "window_days": 28,
         "current_window": {
-          "start": "2026-11-23",
-          "end": "2026-12-20"
+          "start": "2026-11-24",
+          "end": "2026-12-21"
         },
         "previous_window": {
-          "start": "2026-10-26",
-          "end": "2026-11-22"
+          "start": "2026-10-27",
+          "end": "2026-11-23"
         },
         "anchors": null,
         "rotation_index": null,
@@ -362,8 +362,8 @@
         "note": "No sustainability data available.",
         "window": {
           "days": 42,
-          "start": "2026-11-09",
-          "end": "2026-12-20"
+          "start": "2026-11-10",
+          "end": "2026-12-21"
         }
       },
       "dfa_a1_profile": null
@@ -383,7 +383,7 @@
       ],
       "basis": {
         "stream_1": {
-          "ctl_slope": -0.2,
+          "ctl_slope": null,
           "acwr_trend": null,
           "hard_day_pattern": 0,
           "weeks_available": 4
@@ -401,8 +401,8 @@
         "data_quality": "good",
         "stream_agreement": null
       },
-      "previous_phase": "Base",
-      "phase_duration_weeks": 4,
+      "previous_phase": null,
+      "phase_duration_weeks": 1,
       "dossier_declared": null,
       "dossier_agreement": null
     },
@@ -431,7 +431,7 @@
     "p_max": null,
     "power_model_source": "unavailable",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-20T22:58:40.790900",
+    "calculation_timestamp": "2026-12-21T01:52:29.474400",
     "data_quality": {
       "hrv_data_points": 0,
       "rhr_data_points": 0,
